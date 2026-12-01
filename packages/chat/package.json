@@ -54,7 +54,7 @@
     "react-hook-form": "^7.71.1",
     "react-markdown": "^10.1.0",
     "react-remove-scroll": "^2.6.3",
-    "react-router": "^8.3.0",
+    "react-router": "^8.5.1",
     "remark-gfm": "^4.0.1",
     "scroll-into-view-if-needed": "^2.2.26",
     "tslib": "^2.4.0",
